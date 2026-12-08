@@ -44,7 +44,7 @@ def _partir_en_chunks(texto, tamano_chunk, solape):
     return chunks
 
 
-def cargar_y_fragmentar(carpeta="./data", tamano_chunk=1000, solape=150):
+def cargar_y_fragmentar(carpeta="./data", tamano_chunk=1500, solape=150):
     """Lee los .md de `carpeta` y los fragmenta por sección (encabezados '## ').
 
     Cada fragmento guarda como metadatos el archivo, el título del documento y la

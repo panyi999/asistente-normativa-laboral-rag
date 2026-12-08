@@ -25,7 +25,7 @@ with st.sidebar:
 
     st.divider()
     k = st.slider("Fragmentos a recuperar (k)", min_value=1, max_value=8, value=4)
-    tamano_chunk = st.slider("Tamaño de chunk (caracteres)", min_value=400, max_value=2000, value=1000, step=200)
+    tamano_chunk = st.slider("Tamaño de chunk (caracteres)", min_value=400, max_value=2000, value=1500, step=100)
     solape = st.slider("Solape entre chunks (caracteres)", min_value=0, max_value=300, value=150, step=50)
 
     st.divider()
