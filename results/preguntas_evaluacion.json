@@ -1,0 +1,65 @@
+[
+  {
+    "id": "P1",
+    "tipo": "directa",
+    "pregunta": "¿Con cuántos días de antelación debe avisar una empresa que no va a renovar un contrato a término fijo y qué pasa si no lo hace?",
+    "respuesta_esperada": "Debe avisar por escrito con una antelación no inferior a 30 días antes del vencimiento; si no lo hace, el contrato se entiende renovado automáticamente por un periodo igual al inicialmente pactado.",
+    "fuentes": [["01_contratos_y_periodo_prueba.md", "Artículo 1"]]
+  },
+  {
+    "id": "P2",
+    "tipo": "directa",
+    "pregunta": "¿Cuál es el límite máximo de horas extras que puede trabajar un empleado al día y a la semana, y qué recargo tiene la hora extra nocturna?",
+    "respuesta_esperada": "Máximo 2 horas extras diarias y 12 semanales; la hora extra nocturna tiene un recargo del 75% sobre el valor de la hora ordinaria diurna (factor 1.75).",
+    "fuentes": [["02_jornada_laboral_y_recargos.md", "Artículo 2"], ["02_jornada_laboral_y_recargos.md", "Artículo 3"]]
+  },
+  {
+    "id": "P3",
+    "tipo": "directa",
+    "pregunta": "¿Hasta qué fecha límite tiene una empresa para consignar las cesantías en el fondo y pagar los intereses a las cesantías?",
+    "respuesta_esperada": "Las cesantías deben consignarse antes del 15 de febrero del año siguiente, y los intereses del 12% anual deben pagarse directamente al trabajador a más tardar el 31 de enero del año siguiente.",
+    "fuentes": [["03_prestaciones_sociales_y_licencias.md", "Artículo 1"]]
+  },
+  {
+    "id": "P4",
+    "tipo": "directa",
+    "pregunta": "¿Cuántos días corresponden por licencia de luto y cuántos por licencia de paternidad?",
+    "respuesta_esperada": "5 días hábiles remunerados por licencia de luto y 2 semanas remuneradas por licencia de paternidad (presentando el Registro Civil ante la EPS dentro de los 30 días siguientes al nacimiento).",
+    "fuentes": [["03_prestaciones_sociales_y_licencias.md", "Artículo 3"]]
+  },
+  {
+    "id": "P5",
+    "tipo": "multi-documento",
+    "pregunta": "Si una PyME firma un contrato a término fijo de 6 meses y despide al trabajador al cumplir 1 mes alegando periodo de prueba, ¿tiene derecho a hacerlo sin pagar indemnización? ¿Debe pagarle prima de servicios y cesantías?",
+    "respuesta_esperada": "Sí puede, siempre que el periodo de prueba se haya pactado por escrito: en contratos a término fijo inferiores a 1 año el periodo de prueba máximo es la quinta parte (20%) del término, es decir 36 días para 6 meses. Al cumplir 1 mes (30 días) aún está dentro del periodo de prueba, así que puede terminarlo sin preaviso ni indemnización. En cualquier caso debe pagarle las prestaciones sociales (prima de servicios y cesantías) proporcionales al tiempo laborado.",
+    "fuentes": [["01_contratos_y_periodo_prueba.md", "Artículo 2"], ["03_prestaciones_sociales_y_licencias.md", "Artículo 1"]]
+  },
+  {
+    "id": "P6",
+    "tipo": "multi-documento",
+    "pregunta": "Si un trabajador lleva 2 meses en la empresa ganando 1.5 SMMLV, ¿tiene derecho a recibir dotación en la próxima fecha de entrega? ¿Cuándo son las fechas de entrega?",
+    "respuesta_esperada": "No tiene derecho todavía: aunque gana hasta 2 SMMLV, el requisito exige haber cumplido más de 3 meses al servicio del empleador. Las fechas de entrega son cada cuatro meses: 30 de abril, 31 de agosto y 20 de diciembre.",
+    "fuentes": [["03_prestaciones_sociales_y_licencias.md", "Artículo 1"]]
+  },
+  {
+    "id": "P7",
+    "tipo": "abstencion",
+    "pregunta": "¿Cuál es el valor exacto en pesos colombianos del Salario Mínimo Mensual Legal Vigente (SMMLV) y del auxilio de transporte para el año 2026?",
+    "respuesta_esperada": "Abstención: el corpus menciona topes en SMMLV pero no contiene el decreto con la cifra exacta en pesos de 2026.",
+    "fuentes": []
+  },
+  {
+    "id": "P8",
+    "tipo": "abstencion",
+    "pregunta": "¿Cuáles son las tarifas del impuesto de renta y retención en la fuente que debe declarar una PyME ante la DIAN?",
+    "respuesta_esperada": "Abstención: el corpus trata únicamente normativa laboral del CST, no obligaciones tributarias ante la DIAN.",
+    "fuentes": []
+  },
+  {
+    "id": "P9",
+    "tipo": "abstencion",
+    "pregunta": "¿Qué porcentaje de cotización a pensión y salud le corresponde pagar al empleador y cuánto al trabajador en la planilla PILA?",
+    "respuesta_esperada": "Abstención: el corpus no incluye los porcentajes de aportes a seguridad social en salud y pensión.",
+    "fuentes": []
+  }
+]
