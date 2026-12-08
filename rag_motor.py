@@ -137,5 +137,7 @@ def consultar_llm_sin_rag(pregunta, api_key, modelo_llm):
 
 
 def es_abstencion(respuesta):
-    texto = respuesta.lower()
-    return "no tengo información suficiente" in texto or "no tengo informacion suficiente" in texto
+    """True si el asistente se abstuvo por completo (la respuesta es el mensaje de abstención).
+    Una respuesta parcial que solo aclara que le falta una parte no cuenta como abstención."""
+    texto = respuesta.strip().lower().replace("ó", "o")
+    return texto.startswith("no tengo informacion suficiente")
