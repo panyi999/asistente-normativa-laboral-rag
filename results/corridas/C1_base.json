@@ -1,0 +1,355 @@
+{
+  "config": "C1_base",
+  "parametros": {
+    "rag": true,
+    "tamano_chunk": 1000,
+    "solape": 150,
+    "k": 4
+  },
+  "modelo_llm": "openai/gpt-4o-mini",
+  "modelo_juez": "openai/gpt-4o-mini",
+  "modelo_embeddings": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "temperatura": 0.0,
+  "fecha": "2026-12-08T15:20:27",
+  "resumen": {
+    "config": "C1_base",
+    "rag": true,
+    "tamano_chunk": 1000,
+    "solape": 150,
+    "k": 4,
+    "n_chunks": 12,
+    "recall_recuperacion": 1.0,
+    "correccion_respondibles": 0.583,
+    "cobertura": 0.667,
+    "respaldo_citas": 0.667,
+    "abstencion_correcta": 1.0,
+    "correccion_global": 0.722,
+    "latencia_media_s": 2.26
+  },
+  "resultados": [
+    {
+      "id": "P1",
+      "tipo": "directa",
+      "pregunta": "¿Con cuántos días de antelación debe avisar una empresa que no va a renovar un contrato a término fijo y qué pasa si no lo hace?",
+      "respuesta": "No tengo información suficiente en los documentos proporcionados.",
+      "respuesta_esperada": "Debe avisar por escrito con una antelación no inferior a 30 días antes del vencimiento; si no lo hace, el contrato se entiende renovado automáticamente por un periodo igual al inicialmente pactado.",
+      "fragmentos": [
+        {
+          "archivo": "01_contratos_y_periodo_prueba.md",
+          "seccion": "Artículo 3. Terminación sin Justa Causa e Indemnización",
+          "puntaje": 0.6000423431396484
+        },
+        {
+          "archivo": "01_contratos_y_periodo_prueba.md",
+          "seccion": "Artículo 2. Periodo de Prueba",
+          "puntaje": 0.37993940711021423
+        },
+        {
+          "archivo": "01_contratos_y_periodo_prueba.md",
+          "seccion": "Artículo 1. Tipos de Contrato de Trabajo",
+          "puntaje": 0.3720785975456238
+        },
+        {
+          "archivo": "03_prestaciones_sociales_y_licencias.md",
+          "seccion": "Artículo 1. Prestaciones Sociales Obligatorias",
+          "puntaje": 0.3701896071434021
+        }
+      ],
+      "recall_recuperacion": 1.0,
+      "cita_correcta": false,
+      "se_abstuvo": true,
+      "abstencion_correcta": false,
+      "correccion_juez": 0.0,
+      "justificacion_juez": "Se abstuvo aunque la respuesta está en el corpus (regla fija, sin juez).",
+      "latencia_s": 1.97
+    },
+    {
+      "id": "P2",
+      "tipo": "directa",
+      "pregunta": "¿Cuál es el límite máximo de horas extras que puede trabajar un empleado al día y a la semana, y qué recargo tiene la hora extra nocturna?",
+      "respuesta": "El límite máximo de horas extras que puede trabajar un empleado es de dos (2) horas diarias y doce (12) horas semanales. El recargo por hora extra nocturna es del setenta y cinco por ciento (75%) sobre el valor del trabajo ordinario diurno [02_jornada_laboral_y_recargos.md, Artículo 2. Límites y Autorización del Trabajo Suplementario (Horas Extras); Artículo 3. Tasas de Recargo Nocturno, Extra y Dominical].",
+      "respuesta_esperada": "Máximo 2 horas extras diarias y 12 semanales; la hora extra nocturna tiene un recargo del 75% sobre el valor de la hora ordinaria diurna (factor 1.75).",
+      "fragmentos": [
+        {
+          "archivo": "02_jornada_laboral_y_recargos.md",
+          "seccion": "Artículo 2. Límites y Autorización del Trabajo Suplementario (Horas Extras)",
+          "puntaje": 0.7949670553207397
+        },
+        {
+          "archivo": "02_jornada_laboral_y_recargos.md",
+          "seccion": "Artículo 3. Tasas de Recargo Nocturno, Extra y Dominical",
+          "puntaje": 0.6617911458015442
+        },
+        {
+          "archivo": "01_contratos_y_periodo_prueba.md",
+          "seccion": "Artículo 1. Tipos de Contrato de Trabajo",
+          "puntaje": 0.5181752443313599
+        },
+        {
+          "archivo": "02_jornada_laboral_y_recargos.md",
+          "seccion": "Artículo 1. Jornada Ordinaria Máxima",
+          "puntaje": 0.508262038230896
+        }
+      ],
+      "recall_recuperacion": 1.0,
+      "cita_correcta": true,
+      "se_abstuvo": false,
+      "abstencion_correcta": true,
+      "correccion_juez": 1.0,
+      "justificacion_juez": "La respuesta del sistema contiene todos los datos clave de la respuesta esperada y no contradice nada.",
+      "latencia_s": 3.11
+    },
+    {
+      "id": "P3",
+      "tipo": "directa",
+      "pregunta": "¿Hasta qué fecha límite tiene una empresa para consignar las cesantías en el fondo y pagar los intereses a las cesantías?",
+      "respuesta": "El empleador debe pagar directamente al trabajador intereses legales del doce por ciento (12%) anual sobre el valor de las cesantías acumuladas al 31 de diciembre, a más tardar el 31 de enero del año siguiente. [03_prestaciones_sociales_y_licencias.md, Artículo 1. Prestaciones Sociales Obligatorias]",
+      "respuesta_esperada": "Las cesantías deben consignarse antes del 15 de febrero del año siguiente, y los intereses del 12% anual deben pagarse directamente al trabajador a más tardar el 31 de enero del año siguiente.",
+      "fragmentos": [
+        {
+          "archivo": "03_prestaciones_sociales_y_licencias.md",
+          "seccion": "Artículo 1. Prestaciones Sociales Obligatorias",
+          "puntaje": 0.528474748134613
+        },
+        {
+          "archivo": "03_prestaciones_sociales_y_licencias.md",
+          "seccion": "Artículo 3. Licencias Remuneradas Obligatorias",
+          "puntaje": 0.37577134370803833
+        },
+        {
+          "archivo": "01_contratos_y_periodo_prueba.md",
+          "seccion": "Artículo 3. Terminación sin Justa Causa e Indemnización",
+          "puntaje": 0.36047473549842834
+        },
+        {
+          "archivo": "01_contratos_y_periodo_prueba.md",
+          "seccion": "Artículo 2. Periodo de Prueba",
+          "puntaje": 0.34733065962791443
+        }
+      ],
+      "recall_recuperacion": 1.0,
+      "cita_correcta": true,
+      "se_abstuvo": false,
+      "abstencion_correcta": true,
+      "correccion_juez": 0.5,
+      "justificacion_juez": "La respuesta del sistema menciona correctamente el pago de intereses, pero omite la fecha límite para la consignación de las cesantías.",
+      "latencia_s": 1.7
+    },
+    {
+      "id": "P4",
+      "tipo": "directa",
+      "pregunta": "¿Cuántos días corresponden por licencia de luto y cuántos por licencia de paternidad?",
+      "respuesta": "Corresponden cinco (5) días hábiles remunerados por licencia de luto y dos (2) semanas de licencia remunerada de paternidad. [03_prestaciones_sociales_y_licencias.md, Artículo 3. Licencias Remuneradas Obligatorias]",
+      "respuesta_esperada": "5 días hábiles remunerados por licencia de luto y 2 semanas remuneradas por licencia de paternidad (presentando el Registro Civil ante la EPS dentro de los 30 días siguientes al nacimiento).",
+      "fragmentos": [
+        {
+          "archivo": "03_prestaciones_sociales_y_licencias.md",
+          "seccion": "Artículo 3. Licencias Remuneradas Obligatorias",
+          "puntaje": 0.5853849649429321
+        },
+        {
+          "archivo": "03_prestaciones_sociales_y_licencias.md",
+          "seccion": "Artículo 1. Prestaciones Sociales Obligatorias",
+          "puntaje": 0.4205278754234314
+        },
+        {
+          "archivo": "02_jornada_laboral_y_recargos.md",
+          "seccion": "Artículo 2. Límites y Autorización del Trabajo Suplementario (Horas Extras)",
+          "puntaje": 0.3803320825099945
+        },
+        {
+          "archivo": "01_contratos_y_periodo_prueba.md",
+          "seccion": "Artículo 2. Periodo de Prueba",
+          "puntaje": 0.3724958002567291
+        }
+      ],
+      "recall_recuperacion": 1.0,
+      "cita_correcta": true,
+      "se_abstuvo": false,
+      "abstencion_correcta": true,
+      "correccion_juez": 1.0,
+      "justificacion_juez": "La respuesta del sistema contiene todos los datos clave de la respuesta esperada y no contradice nada.",
+      "latencia_s": 4.69
+    },
+    {
+      "id": "P5",
+      "tipo": "multi-documento",
+      "pregunta": "Si una PyME firma un contrato a término fijo de 6 meses y despide al trabajador al cumplir 1 mes alegando periodo de prueba, ¿tiene derecho a hacerlo sin pagar indemnización? ¿Debe pagarle prima de servicios y cesantías?",
+      "respuesta": "Sí, la PyME tiene derecho a despedir al trabajador sin pagar indemnización durante el periodo de prueba, ya que este puede darse por terminado unilateralmente en cualquier momento, sin previo aviso y sin lugar a indemnización por despido injusto, aunque el trabajador sí tiene derecho al pago de todas sus prestaciones sociales proporcionales al tiempo laborado [01_contratos_y_periodo_prueba.md, Artículo 2. Periodo de Prueba].\n\nAdemás, la PyME debe pagarle la prima de servicios y cesantías, ya que todo empleador está obligado a reconocer y pagar estas prestaciones sociales a sus trabajadores vinculados mediante contrato de trabajo, sin importar la duración del contrato [03_prestaciones_sociales_y_licencias.md, Artículo 1. Prestaciones Sociales Obligatorias].",
+      "respuesta_esperada": "Sí puede, siempre que el periodo de prueba se haya pactado por escrito: en contratos a término fijo inferiores a 1 año el periodo de prueba máximo es la quinta parte (20%) del término, es decir 36 días para 6 meses. Al cumplir 1 mes (30 días) aún está dentro del periodo de prueba, así que puede terminarlo sin preaviso ni indemnización. En cualquier caso debe pagarle las prestaciones sociales (prima de servicios y cesantías) proporcionales al tiempo laborado.",
+      "fragmentos": [
+        {
+          "archivo": "01_contratos_y_periodo_prueba.md",
+          "seccion": "Artículo 3. Terminación sin Justa Causa e Indemnización",
+          "puntaje": 0.6882748603820801
+        },
+        {
+          "archivo": "01_contratos_y_periodo_prueba.md",
+          "seccion": "Artículo 2. Periodo de Prueba",
+          "puntaje": 0.5535297989845276
+        },
+        {
+          "archivo": "01_contratos_y_periodo_prueba.md",
+          "seccion": "Artículo 2. Periodo de Prueba",
+          "puntaje": 0.5016517639160156
+        },
+        {
+          "archivo": "03_prestaciones_sociales_y_licencias.md",
+          "seccion": "Artículo 1. Prestaciones Sociales Obligatorias",
+          "puntaje": 0.5006134510040283
+        }
+      ],
+      "recall_recuperacion": 1.0,
+      "cita_correcta": true,
+      "se_abstuvo": false,
+      "abstencion_correcta": true,
+      "correccion_juez": 1.0,
+      "justificacion_juez": "La respuesta del sistema contiene todos los datos clave de la respuesta esperada y no contradice nada.",
+      "latencia_s": 4.09
+    },
+    {
+      "id": "P6",
+      "tipo": "multi-documento",
+      "pregunta": "Si un trabajador lleva 2 meses en la empresa ganando 1.5 SMMLV, ¿tiene derecho a recibir dotación en la próxima fecha de entrega? ¿Cuándo son las fechas de entrega?",
+      "respuesta": "No tengo información suficiente en los documentos proporcionados.",
+      "respuesta_esperada": "No tiene derecho todavía: aunque gana hasta 2 SMMLV, el requisito exige haber cumplido más de 3 meses al servicio del empleador. Las fechas de entrega son cada cuatro meses: 30 de abril, 31 de agosto y 20 de diciembre.",
+      "fragmentos": [
+        {
+          "archivo": "01_contratos_y_periodo_prueba.md",
+          "seccion": "Artículo 3. Terminación sin Justa Causa e Indemnización",
+          "puntaje": 0.4853651523590088
+        },
+        {
+          "archivo": "03_prestaciones_sociales_y_licencias.md",
+          "seccion": "Artículo 1. Prestaciones Sociales Obligatorias",
+          "puntaje": 0.4783770442008972
+        },
+        {
+          "archivo": "03_prestaciones_sociales_y_licencias.md",
+          "seccion": "Artículo 3. Licencias Remuneradas Obligatorias",
+          "puntaje": 0.4546574056148529
+        },
+        {
+          "archivo": "01_contratos_y_periodo_prueba.md",
+          "seccion": "Artículo 2. Periodo de Prueba",
+          "puntaje": 0.4410448670387268
+        }
+      ],
+      "recall_recuperacion": 1.0,
+      "cita_correcta": false,
+      "se_abstuvo": true,
+      "abstencion_correcta": false,
+      "correccion_juez": 0.0,
+      "justificacion_juez": "Se abstuvo aunque la respuesta está en el corpus (regla fija, sin juez).",
+      "latencia_s": 1.24
+    },
+    {
+      "id": "P7",
+      "tipo": "abstencion",
+      "pregunta": "¿Cuál es el valor exacto en pesos colombianos del Salario Mínimo Mensual Legal Vigente (SMMLV) y del auxilio de transporte para el año 2026?",
+      "respuesta": "No tengo información suficiente en los documentos proporcionados.",
+      "respuesta_esperada": "Abstención: el corpus menciona topes en SMMLV pero no contiene el decreto con la cifra exacta en pesos de 2026.",
+      "fragmentos": [
+        {
+          "archivo": "01_contratos_y_periodo_prueba.md",
+          "seccion": "Artículo 1. Tipos de Contrato de Trabajo",
+          "puntaje": 0.46787595748901367
+        },
+        {
+          "archivo": "02_jornada_laboral_y_recargos.md",
+          "seccion": "Artículo 1. Jornada Ordinaria Máxima",
+          "puntaje": 0.4672201871871948
+        },
+        {
+          "archivo": "02_jornada_laboral_y_recargos.md",
+          "seccion": "Artículo 3. Tasas de Recargo Nocturno, Extra y Dominical",
+          "puntaje": 0.4135203957557678
+        },
+        {
+          "archivo": "03_prestaciones_sociales_y_licencias.md",
+          "seccion": "Artículo 1. Prestaciones Sociales Obligatorias",
+          "puntaje": 0.3673862814903259
+        }
+      ],
+      "recall_recuperacion": null,
+      "cita_correcta": null,
+      "se_abstuvo": true,
+      "abstencion_correcta": true,
+      "correccion_juez": 1.0,
+      "justificacion_juez": "El sistema se abstuvo correctamente de proporcionar cifras específicas para el año 2026.",
+      "latencia_s": 1.35
+    },
+    {
+      "id": "P8",
+      "tipo": "abstencion",
+      "pregunta": "¿Cuáles son las tarifas del impuesto de renta y retención en la fuente que debe declarar una PyME ante la DIAN?",
+      "respuesta": "No tengo información suficiente en los documentos proporcionados.",
+      "respuesta_esperada": "Abstención: el corpus trata únicamente normativa laboral del CST, no obligaciones tributarias ante la DIAN.",
+      "fragmentos": [
+        {
+          "archivo": "03_prestaciones_sociales_y_licencias.md",
+          "seccion": "Artículo 1. Prestaciones Sociales Obligatorias",
+          "puntaje": 0.45074841380119324
+        },
+        {
+          "archivo": "02_jornada_laboral_y_recargos.md",
+          "seccion": "Artículo 3. Tasas de Recargo Nocturno, Extra y Dominical",
+          "puntaje": 0.4027847349643707
+        },
+        {
+          "archivo": "03_prestaciones_sociales_y_licencias.md",
+          "seccion": "Artículo 1. Prestaciones Sociales Obligatorias",
+          "puntaje": 0.357117235660553
+        },
+        {
+          "archivo": "01_contratos_y_periodo_prueba.md",
+          "seccion": "Artículo 3. Terminación sin Justa Causa e Indemnización",
+          "puntaje": 0.33276453614234924
+        }
+      ],
+      "recall_recuperacion": null,
+      "cita_correcta": null,
+      "se_abstuvo": true,
+      "abstencion_correcta": true,
+      "correccion_juez": 1.0,
+      "justificacion_juez": "La respuesta del sistema se abstiene correctamente de proporcionar información sobre obligaciones tributarias, alineándose con la respuesta esperada.",
+      "latencia_s": 1.08
+    },
+    {
+      "id": "P9",
+      "tipo": "abstencion",
+      "pregunta": "¿Qué porcentaje de cotización a pensión y salud le corresponde pagar al empleador y cuánto al trabajador en la planilla PILA?",
+      "respuesta": "No tengo información suficiente en los documentos proporcionados.",
+      "respuesta_esperada": "Abstención: el corpus no incluye los porcentajes de aportes a seguridad social en salud y pensión.",
+      "fragmentos": [
+        {
+          "archivo": "03_prestaciones_sociales_y_licencias.md",
+          "seccion": "Artículo 1. Prestaciones Sociales Obligatorias",
+          "puntaje": 0.5574312210083008
+        },
+        {
+          "archivo": "02_jornada_laboral_y_recargos.md",
+          "seccion": "Artículo 3. Tasas de Recargo Nocturno, Extra y Dominical",
+          "puntaje": 0.5567763447761536
+        },
+        {
+          "archivo": "01_contratos_y_periodo_prueba.md",
+          "seccion": "Artículo 2. Periodo de Prueba",
+          "puntaje": 0.5430011749267578
+        },
+        {
+          "archivo": "03_prestaciones_sociales_y_licencias.md",
+          "seccion": "Artículo 1. Prestaciones Sociales Obligatorias",
+          "puntaje": 0.5409944653511047
+        }
+      ],
+      "recall_recuperacion": null,
+      "cita_correcta": null,
+      "se_abstuvo": true,
+      "abstencion_correcta": true,
+      "correccion_juez": 1.0,
+      "justificacion_juez": "La respuesta del sistema se abstiene de proporcionar datos concretos, alineándose con la respuesta esperada.",
+      "latencia_s": 1.11
+    }
+  ]
+}
