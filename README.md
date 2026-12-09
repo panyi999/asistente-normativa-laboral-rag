@@ -20,7 +20,7 @@ asistente-normativa-laboral-rag/
 │   ├── corridas/                              # Una corrida JSON por configuración experimental
 │   ├── resumen_metricas.csv                   # Tabla de métricas por configuración
 │   └── resumen_metricas.md
-├── docs/                                      # Informe final (PDF y Word), versión Markdown y figuras
+├── docs/                                      # Informe final en PDF, versión Markdown y figuras
 ├── rag_motor.py                               # Lectura, chunking, embeddings, recuperación y LLM
 ├── app.py                                     # Interfaz web en Streamlit
 ├── experimentos.py                            # Evaluación reproducible de configuraciones
