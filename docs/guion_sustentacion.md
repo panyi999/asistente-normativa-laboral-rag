@@ -82,7 +82,7 @@ Con un juez LLM que compara contra la respuesta esperada (1 / 0,5 / 0) y una reg
 No es un problema de búsqueda: el fragmento correcto llega. El modelo razona mal la condición "más de 3 meses". Lo resolvería una regla de sistema experto o un modelo más grande.
 
 **¿Cuánto cuesta?**
-Embeddings: gratis y locales. LLM: los 5 experimentos completos (90 respuestas + 90 evaluaciones) costaron menos de 0,05 USD.
+Embeddings: gratis y locales. LLM: una corrida completa de los 5 experimentos (45 respuestas + sus evaluaciones) costaron menos de 0,05 USD.
 
 **¿Qué diferencia hay con fine-tuning?**
 Fine-tuning cambia los pesos del modelo con ejemplos; es caro, hay que repetirlo cuando cambia la ley y no da citas. RAG deja el modelo igual y le entrega la información en el momento de la pregunta.

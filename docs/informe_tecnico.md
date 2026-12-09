@@ -169,7 +169,7 @@ Se compararon cinco configuraciones sobre las mismas 9 preguntas, con el mismo L
 
 **Pregunta P6 (dotación): un error de razonamiento, no de recuperación.** En C5 el fragmento correcto llega al LLM, pero el modelo concluye que un trabajador con 2 meses "ha cumplido más de un mes" y por tanto tiene derecho a dotación, cuando la norma exige *más de tres meses*. El límite aquí es la capacidad de razonamiento del modelo pequeño `gpt-4o-mini`, no el RAG. Un modelo más grande, o una capa de reglas explícitas (sistema experto) para condiciones numéricas como antigüedad y topes salariales, lo resolvería.
 
-**Costo y latencia.** Todas las configuraciones RAG responden en unos 2 segundos. Las 90 respuestas más las 90 evaluaciones del juez costaron menos de 0,05 USD en OpenRouter, y el modelo de embeddings corre localmente en CPU, sin costo.
+**Costo y latencia.** Todas las configuraciones RAG responden en unos 2 segundos. Las 45 respuestas de una corrida completa, más sus evaluaciones del juez, costaron menos de 0,05 USD en OpenRouter, y el modelo de embeddings corre localmente en CPU, sin costo.
 
 ## 8. Conclusiones
 
